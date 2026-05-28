@@ -1,0 +1,13 @@
+{
+  "itemGroup.antutilities": "Example Mod Tab",
+  "block.antutilities.example_block": "Example Block",
+  "item.antutilities.example_item": "Example Item",
+
+  "antutilities.configuration.title": "AntUtilities Configs",
+  "antutilities.configuration.section.antutilities.common.toml": "AntUtilities Configs",
+  "antutilities.configuration.section.antutilities.common.toml.title": "AntUtilities Configs",
+  "antutilities.configuration.items": "Item List",
+  "antutilities.configuration.logDirtBlock": "Log Dirt Block",
+  "antutilities.configuration.magicNumberIntroduction": "Magic Number Text",
+  "antutilities.configuration.magicNumber": "Magic Number"
+}
